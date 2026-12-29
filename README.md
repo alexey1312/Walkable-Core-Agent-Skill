@@ -4,7 +4,7 @@
 
 # Walkable Core Agent Skills
 
-[![Validate](https://github.com/alexey1312/Reflex-Agent-Skill/actions/workflows/validate.yml/badge.svg)](https://github.com/alexey1312/Reflex-Agent-Skill/actions/workflows/validate.yml)
+[![Validate](https://github.com/alexey1312/Walkable-Core-Agent-Skill/actions/workflows/validate.yml/badge.svg)](https://github.com/alexey1312/Walkable-Core-Agent-Skill/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Four coordinated Agent Skills for app logic that must not fail.**
@@ -82,19 +82,19 @@ The full table is in [references/evidence.md](references/evidence.md).
 ### skills.sh
 
 ```bash
-npx skills add https://github.com/alexey1312/Reflex-Agent-Skill
+npx skills add https://github.com/alexey1312/Walkable-Core-Agent-Skill
 ```
 
 One skill only:
 
 ```bash
-npx skills add https://github.com/alexey1312/Reflex-Agent-Skill --skill walkable-core-explorer
+npx skills add https://github.com/alexey1312/Walkable-Core-Agent-Skill --skill walkable-core-explorer
 ```
 
 ### Claude Code plugin
 
 ```bash
-/plugin marketplace add alexey1312/Reflex-Agent-Skill
+/plugin marketplace add alexey1312/Walkable-Core-Agent-Skill
 ```
 
 ```bash
@@ -112,7 +112,7 @@ You can also copy the folders under `skills/` to the skills directory of your to
 ### pi
 
 ```bash
-pi install https://github.com/alexey1312/Reflex-Agent-Skill
+pi install https://github.com/alexey1312/Walkable-Core-Agent-Skill
 ```
 
 ## Scripts

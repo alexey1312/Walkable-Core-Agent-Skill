@@ -59,8 +59,8 @@ jobs:
           body: |
             One `.skill` archive per skill, built by `scripts/package_skills.py` (evals left out).
 
-            - Install all four: `npx skills add https://github.com/alexey1312/Reflex-Agent-Skill`
-            - Claude Code plugin: `/plugin marketplace add alexey1312/Reflex-Agent-Skill`, then `/plugin install walkable-core-skills@walkable-core-skills`
+            - Install all four: `npx skills add https://github.com/alexey1312/Walkable-Core-Agent-Skill`
+            - Claude Code plugin: `/plugin marketplace add alexey1312/Walkable-Core-Agent-Skill`, then `/plugin install walkable-core-skills@walkable-core-skills`
             - Manual: download an archive below and install it per your tool's skills docs (see the README)
           files: dist/*.skill
           fail_on_unmatched_files: true
