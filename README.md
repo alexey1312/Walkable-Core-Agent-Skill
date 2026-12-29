@@ -17,6 +17,8 @@ The architecture follows Shopify's article about
 [Reflex](https://shopify.engineering/reflex).
 These skills have no relation to Shopify or to the Python web framework [Reflex](https://reflex.dev).
 
+**Website:** <https://blog.kakoulin.com/apps/walkable-core-agent-skills>
+
 ## The bug that the examples find
 
 A person sends order A. The server accepts it.
