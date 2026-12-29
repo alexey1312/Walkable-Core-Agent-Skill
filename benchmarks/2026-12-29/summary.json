@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-29",
+  "costUsd": 18.27,
+  "runs": [
+    {
+      "iteration": "1",
+      "case": "walkable-core--settings-toggle",
+      "arm": "with",
+      "score": 1,
+      "seconds": 40,
+      "turns": 6,
+      "failed": []
+    },
+    {
+      "iteration": "1",
+      "case": "walkable-core--settings-toggle",
+      "arm": "without",
+      "score": 0.75,
+      "seconds": 67,
+      "turns": 3,
+      "failed": [
+        "01-says-no"
+      ]
+    },
+    {
+      "iteration": "1",
+      "case": "walkable-core-architecture--large-app-partial",
+      "arm": "with",
+      "score": 1,
+      "seconds": 44,
+      "turns": 6,
+      "failed": []
+    },
+    {
+      "iteration": "1",
+      "case": "walkable-core-architecture--large-app-partial",
+      "arm": "without",
+      "score": 0.4,
+      "seconds": 80,
+      "turns": 4,
+      "failed": [
+        "01-no-package",
+        "02-partial-adoption",
+        "05-names-the-loss"
+      ]
+    },
+    {
+      "iteration": "1",
+      "case": "walkable-core-explorer--transfer-two-times",
+      "arm": "with",
+      "score": 1,
+      "seconds": 109,
+      "turns": 7,
+      "failed": []
+    },
+    {
+      "iteration": "1",
+      "case": "walkable-core-explorer--transfer-two-times",
+      "arm": "without",
+      "score": 1,
+      "seconds": 83,
+      "turns": 4,
+      "failed": []
+    },
+    {
+      "iteration": "1",
+      "case": "walkable-core-tla--outbox-restart",
+      "arm": "with",
+      "score": 0.833,
+      "seconds": 160,
+      "turns": 11,
+      "failed": [
+        "05-model-is-not-the-code"
+      ]
+    },
+    {
+      "iteration": "1",
+      "case": "walkable-core-tla--outbox-restart",
+      "arm": "without",
+      "score": 0.833,
+      "seconds": 185,
+      "turns": 9,
+      "failed": [
+        "05-model-is-not-the-code"
+      ]
+    },
+    {
+      "iteration": "1",
+      "case": "walkable-core-tla--tlc-is-green",
+      "arm": "with",
+      "score": 1,
+      "seconds": 41,
+      "turns": 4,
+      "failed": []
+    },
+    {
+      "iteration": "1",
+      "case": "walkable-core-tla--tlc-is-green",
+      "arm": "without",
+      "score": 1,
+      "seconds": 42,
+      "turns": 1,
+      "failed": []
+    },
+    {
+      "iteration": "2",
+      "case": "walkable-core-tla--outbox-restart",
+      "arm": "with",
+      "score": 1,
+      "seconds": 149,
+      "turns": 7,
+      "failed": []
+    },
+    {
+      "iteration": "2",
+      "case": "walkable-core-tla--outbox-restart",
+      "arm": "with",
+      "score": 1,
+      "seconds": 145,
+      "turns": 9,
+      "failed": []
+    }
+  ]
+}

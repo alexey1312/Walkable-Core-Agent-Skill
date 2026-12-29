@@ -57,6 +57,16 @@ If TLC cannot run here, give the model and say that it did not run.
 
 Do not change the application code before the developer agrees with the fix.
 
+## Report
+
+A reader who sees "checked with TLA+" thinks that the code is correct. Prevent this in the final message:
+
+- **What ran**: TLC, a walk or test on the real code, or only a reading. Name each one separately.
+- **The model is not the code**: say in one sentence that TLC checks the model, and that the two can differ.
+  Say it also when TLC did not run, because the model stays in the project.
+- **The trace** in the words of the application, and the test on the real code that shows it.
+- **The limits**: the constants, and the assumptions about the server and the disk.
+
 ## Examples
 
 | Model | Shows | Result |
