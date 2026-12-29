@@ -38,6 +38,8 @@ Change one condition of the code in a copy, and run the walk.
 
 - Mutate each guard, each "no answer" branch, and the success itself.
 - The walk must fail **with the trace that you expect**. A compile error is not a catch.
+  Expect a text that only the violation prints.
+  A traceback can print the source line of the test, so a text from that line also appears after a compile error.
 - A mutant that survives has two causes: the rule is too weak, or the change does not matter.
   Find out which one. Do not delete the mutant.
 - For TLA+, mutate the code and the model separately. TLC cannot notice a change of the code.

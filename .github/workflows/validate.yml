@@ -36,12 +36,15 @@ jobs:
         run: python3 scripts/sync_skill_copies.py --check
       - name: Run tests
         run: python3 -m unittest discover -s tests -v
-      - name: Mutants of the TypeScript example
-        working-directory: skills/walkable-core-explorer/examples/typescript
-        run: python3 ../../../../scripts/mutation_check.py mutants.json -- node --test
-      - name: Tests and mutants of the Swift example
-        working-directory: skills/walkable-core-explorer/examples/swift
-        run: python3 ../../../../scripts/mutation_check.py mutants.json -- swift test
-      - name: Tests and mutants of the Kotlin example
-        working-directory: skills/walkable-core-explorer/examples/kotlin
-        run: python3 ../../../../scripts/mutation_check.py mutants.json -- ./run.sh test
+      - name: Mutants of the three examples
+        # The examples do not depend on each other, so they run at the same time.
+        shell: bash
+        run: |
+          check="$PWD/scripts/mutation_check.py"
+          cd skills/walkable-core-explorer/examples
+          (cd typescript && python3 "$check" mutants.json -- node --test) & typescript=$!
+          (cd swift && python3 "$check" mutants.json -- swift test) & swift=$!
+          (cd kotlin && python3 "$check" mutants.json -- ./run.sh test) & kotlin=$!
+          status=0
+          for job in "$typescript" "$swift" "$kotlin"; do wait "$job" || status=1; done
+          exit "$status"
