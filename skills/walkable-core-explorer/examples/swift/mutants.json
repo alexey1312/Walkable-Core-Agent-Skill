@@ -1,0 +1,32 @@
+{
+  "mutants": [
+    {
+      "name": "A new order replaces an order that the app sends",
+      "file": "Sources/Checkout/Checkout.swift",
+      "find": "version == .fixed, state.isSending",
+      "replace": "version == .fixed, false",
+      "expect": "\"server accepts\", \"open B\""
+    },
+    {
+      "name": "A lost connection looks like a refusal",
+      "file": "Sources/Checkout/Checkout.swift",
+      "find": "state.notice = .unknown",
+      "replace": "state.notice = .rejected",
+      "expect": "\"answer: no answer\""
+    },
+    {
+      "name": "A second press sends a second request",
+      "file": "Sources/Checkout/Checkout.swift",
+      "find": "guard let order = state.order, !state.isSending else",
+      "replace": "guard let order = state.order else",
+      "expect": "\"confirm\", \"confirm\""
+    },
+    {
+      "name": "The button does nothing",
+      "file": "Sources/Checkout/Checkout.swift",
+      "find": "guard let order = state.order, !state.isSending else",
+      "replace": "guard let order = state.order, state.isSending else",
+      "expect": "an order is sent"
+    }
+  ]
+}

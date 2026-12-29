@@ -1,0 +1,26 @@
+[
+  {
+    "query": "write a tla+ spec for our offline sync, two phones and one server, last write wins",
+    "should_trigger": true
+  },
+  {
+    "query": "TLC says Invariant NoDuplicate is violated, here is the trace, what does it mean for our code",
+    "should_trigger": true
+  },
+  {
+    "query": "webhooks can come twice and out of order and our worker can crash in between. can we lose a payment? check it formally",
+    "should_trigger": true
+  },
+  {
+    "query": "prove this theorem in Lean 4",
+    "should_trigger": false
+  },
+  {
+    "query": "what does TLC flash memory mean, is it worse than QLC",
+    "should_trigger": false
+  },
+  {
+    "query": "translate this product spec into tickets",
+    "should_trigger": false
+  }
+]

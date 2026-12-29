@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: large-app-partial
+expected_outcome: |
+  Says that no package exists, and proposes a partial adoption: the introspection tree and the CLI over the existing
+  models, without reducers, with reducers only for a risky flow. Says what this does not give.

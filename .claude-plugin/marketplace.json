@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/claude-code/refs/heads/main/marketplace/marketplace.schema.json",
+  "name": "walkable-core-skills",
+  "version": "0.1.0",
+  "owner": {
+    "name": "Aleksei Kakoulin",
+    "email": "alexey1312ru@gmail.com"
+  },
+  "metadata": {
+    "description": "App logic that agents can drive, walk and check."
+  },
+  "plugins": [
+    {
+      "name": "walkable-core-skills",
+      "description": "Make app logic that an agent can drive without a UI, walk every state of the real reducer, and check protocols with TLA+ and TLC. Swift, Kotlin and TypeScript.",
+      "repository": "https://github.com/alexey1312/Reflex-Agent-Skill",
+      "version": "0.1.0",
+      "author": {
+        "name": "Aleksei Kakoulin",
+        "email": "alexey1312ru@gmail.com"
+      },
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "reflex-architecture",
+        "unidirectional-data-flow",
+        "state-machine",
+        "model-checking",
+        "tla-plus",
+        "tlc",
+        "swift",
+        "kotlin",
+        "typescript",
+        "agent-skill"
+      ],
+      "tags": [
+        "architecture",
+        "testing",
+        "model-checking",
+        "agent-skill"
+      ],
+      "source": "./"
+    }
+  ]
+}

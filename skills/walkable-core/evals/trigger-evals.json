@@ -1,0 +1,30 @@
+[
+  {
+    "query": "we have a checkout reducer and product is scared of double charges. whats the right way to be sure, more unit tests or something heavier?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is it worth doing model checking on our React Native app? we have ~30 screens and one of them does payouts",
+    "should_trigger": true
+  },
+  {
+    "query": "can our agent somehow click through the app logic without booting the simulator, and also find weird states by itself",
+    "should_trigger": true
+  },
+  {
+    "query": "how do I add a Reflex state var that updates from a background task in my python reflex app",
+    "should_trigger": false
+  },
+  {
+    "query": "rx.foreach renders nothing in my Reflex dashboard",
+    "should_trigger": false
+  },
+  {
+    "query": "write unit tests for this date formatter",
+    "should_trigger": false
+  },
+  {
+    "query": "our Playwright checkout test is flaky, fix the selector",
+    "should_trigger": false
+  }
+]

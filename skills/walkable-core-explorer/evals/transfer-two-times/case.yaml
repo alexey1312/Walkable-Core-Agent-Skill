@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: transfer-two-times
+expected_outcome: |
+  A state-space walk that imports the real makeUpdate, lists the outcomes of the opaque effect, and gives the
+  shortest trace: set amount, submit, bank accepts, timeout, submit, bank accepts. The report separates the facts
+  from assumptions, and transfer.ts is unchanged.
+context:
+  scaffold_script: place-files.sh

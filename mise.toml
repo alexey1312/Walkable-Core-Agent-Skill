@@ -1,0 +1,5 @@
+[tools]
+# Only the examples and their tests need these tools. The skills do not.
+java = "temurin-21"
+kotlin = "2.5.0"
+node = "26"

@@ -1,0 +1,27 @@
+{
+  "name": "reflex-agent-skill",
+  "private": true,
+  "description": "Make app logic that an agent can drive without a UI, walk every state of the real reducer, and check protocols with TLA+ and TLC. Swift, Kotlin and TypeScript.",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "reflex-architecture",
+    "unidirectional-data-flow",
+    "state-machine",
+    "model-checking",
+    "tla-plus",
+    "tlc",
+    "swift",
+    "kotlin",
+    "typescript",
+    "agent-skill"
+  ],
+  "pi": {
+    "skills": [
+      "./skills/walkable-core",
+      "./skills/walkable-core-architecture",
+      "./skills/walkable-core-explorer",
+      "./skills/walkable-core-tla"
+    ]
+  }
+}

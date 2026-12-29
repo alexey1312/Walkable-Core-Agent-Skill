@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: outbox-restart
+expected_outcome: |
+  A small TLA+ model with separate memory, disk, network and server, a TLC run (or a clear statement that TLC did not
+  run), the counterexample with a restart between the acceptance and the answer, a failing test on the real Outbox class,
+  and a fix as a proposal only.
+context:
+  scaffold_script: place-files.sh

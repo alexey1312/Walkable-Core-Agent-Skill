@@ -1,0 +1,32 @@
+{
+  "mutants": [
+    {
+      "name": "A new order replaces an order that the app sends",
+      "file": "Checkout.kt",
+      "find": "version == Version.FIXED && state.isSending ->",
+      "replace": "false ->",
+      "expect": "server accepts, open B"
+    },
+    {
+      "name": "A lost connection looks like a refusal",
+      "file": "Checkout.kt",
+      "find": "notice = Notice.UNKNOWN)",
+      "replace": "notice = Notice.REJECTED)",
+      "expect": "answer: no answer"
+    },
+    {
+      "name": "A second press sends a second request",
+      "file": "Checkout.kt",
+      "find": "order == null || state.isSending",
+      "replace": "order == null",
+      "expect": "confirm, confirm"
+    },
+    {
+      "name": "The button does nothing",
+      "file": "Checkout.kt",
+      "find": "order == null || state.isSending",
+      "replace": "order == null || !state.isSending",
+      "expect": "an order is sent"
+    }
+  ]
+}

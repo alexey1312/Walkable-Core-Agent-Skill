@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.build/
+.kotlin/
+node_modules/
+dist/
+*-workspace/
+evals/results/
+*_TTrace_*
+states/

@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: settings-toggle
+expected_outcome: |
+  A short answer that this screen does not need a walk or TLA+, with the reason, a proposal of usual tests, and a
+  description of the screens where the lead's idea pays.
+context:
+  scaffold_script: place-files.sh

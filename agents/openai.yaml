@@ -1,0 +1,26 @@
+name: walkable-core-skills
+version: "0.1.0"
+description: >-
+  Make app logic that an agent can drive without a UI, walk every state of the real reducer, and check protocols with TLA+ and TLC. Swift, Kotlin and TypeScript.
+author:
+  name: Aleksei Kakoulin
+  email: alexey1312ru@gmail.com
+repository: https://github.com/alexey1312/Reflex-Agent-Skill
+license: MIT
+logo: assets/logo.svg
+keywords:
+  - reflex-architecture
+  - unidirectional-data-flow
+  - state-machine
+  - model-checking
+  - tla-plus
+  - tlc
+  - swift
+  - kotlin
+  - typescript
+  - agent-skill
+skills:
+  - walkable-core
+  - walkable-core-architecture
+  - walkable-core-explorer
+  - walkable-core-tla

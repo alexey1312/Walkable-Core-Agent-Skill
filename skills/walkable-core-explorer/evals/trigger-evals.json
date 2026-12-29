@@ -1,0 +1,26 @@
+[
+  {
+    "query": "OrderStore.update has isSending and three effects, can a late response from an old order end up on the new one? find the shortest way to break it",
+    "should_trigger": true
+  },
+  {
+    "query": "users report that delete sometimes removes the wrong item after they tap fast. reducer is in trash.ts, find all sequences that do it",
+    "should_trigger": true
+  },
+  {
+    "query": "is there any order of events where our Kotlin PaymentViewModel is stuck in Loading forever",
+    "should_trigger": true
+  },
+  {
+    "query": "write a property based test for this sorting function",
+    "should_trigger": false
+  },
+  {
+    "query": "find the race condition in this Go code with two goroutines and a map",
+    "should_trigger": false
+  },
+  {
+    "query": "why does useEffect run twice",
+    "should_trigger": false
+  }
+]

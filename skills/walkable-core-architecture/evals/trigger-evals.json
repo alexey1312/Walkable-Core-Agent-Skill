@@ -1,0 +1,26 @@
+[
+  {
+    "query": "I want to do what Shopify did with Reflex in our Kotlin app: state, action, message, one update. where do we start",
+    "should_trigger": true
+  },
+  {
+    "query": "move the logic of ProfileView.swift out of SwiftUI so that an agent can run it headless with ls and do commands",
+    "should_trigger": true
+  },
+  {
+    "query": "our navigation lives in @State in 30 views, agents cant open a screen without the simulator. ideas?",
+    "should_trigger": true
+  },
+  {
+    "query": "make a design system for our SwiftUI app",
+    "should_trigger": false
+  },
+  {
+    "query": "convert this Redux store to Zustand",
+    "should_trigger": false
+  },
+  {
+    "query": "deploy my reflex.dev app to a VPS",
+    "should_trigger": false
+  }
+]
