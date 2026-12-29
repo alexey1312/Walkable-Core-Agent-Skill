@@ -1,5 +1,5 @@
 name: walkable-core-skills
-version: "0.1.0"
+version: "1.0.0"
 description: >-
   Make app logic that an agent can drive without a UI, walk every state of the real reducer, and check protocols with TLA+ and TLC. Swift, Kotlin and TypeScript.
 author:
